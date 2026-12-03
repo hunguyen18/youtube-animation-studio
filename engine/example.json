@@ -1,0 +1,91 @@
+{
+  "title": "AI là gì?",
+  "scenes": [
+    {
+      "duration": 4,
+      "background": "studio",
+      "actors": [
+        {
+          "id": "hero",
+          "x": 410,
+          "y": 700,
+          "scale": 0.95,
+          "pose": 1,
+          "emotion": 0,
+          "motion": "talk"
+        }
+      ],
+      "texts": [
+        {
+          "x": 850,
+          "y": 160,
+          "text": "AI là gì?",
+          "size": 58
+        }
+      ]
+    },
+    {
+      "duration": 4,
+      "background": "classroom",
+      "actors": [
+        {
+          "id": "hero",
+          "x": 350,
+          "y": 700,
+          "scale": 0.9,
+          "pose": 2,
+          "emotion": 1
+        },
+        {
+          "id": "teacher",
+          "x": 900,
+          "y": 700,
+          "scale": 0.9,
+          "pose": 1,
+          "emotion": 0,
+          "motion": "talk"
+        }
+      ],
+      "texts": [
+        {
+          "x": 640,
+          "y": 55,
+          "text": "Học cùng nhau",
+          "size": 36
+        }
+      ]
+    },
+    {
+      "duration": 4,
+      "background": "tech",
+      "actors": [
+        {
+          "id": "friend",
+          "x": 350,
+          "y": 700,
+          "scale": 0.9,
+          "pose": 7,
+          "emotion": 1
+        },
+        {
+          "id": "hero",
+          "x": 950,
+          "y": 700,
+          "scale": 0.9,
+          "pose": 10,
+          "emotion": 7,
+          "motion": "bob"
+        }
+      ],
+      "texts": [
+        {
+          "x": 640,
+          "y": 90,
+          "text": "Thử nghiệm AI",
+          "color": "#fff",
+          "size": 42
+        }
+      ]
+    }
+  ]
+}

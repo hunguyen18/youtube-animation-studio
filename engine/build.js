@@ -1,0 +1,1 @@
+const fs=require('fs');const files=['characters.js','backgrounds.js','engine.js'];const code=files.map(f=>fs.readFileSync(f,'utf8')).join('\n');fs.writeFileSync('bundle.cjs',code);fs.writeFileSync('index.html',fs.readFileSync('ui.html','utf8').replace('/*ENGINE*/',()=>code));

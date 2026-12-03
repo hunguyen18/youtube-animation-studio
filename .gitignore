@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak
+episodes/
+frames/
+*.mp4
+*.wav

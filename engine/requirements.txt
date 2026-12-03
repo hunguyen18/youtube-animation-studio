@@ -1,0 +1,5 @@
+skia-python>=120
+numpy>=1.24
+# tuỳ chọn:
+# edge-tts      (giọng dự phòng khi không có VieNeu-TTS)
+# cairosvg>=2.7 (chỉ cho export_video.py cũ)

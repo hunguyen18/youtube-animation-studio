@@ -1,0 +1,562 @@
+{
+ "title": "Cuộc chiến vì một cái xô gỗ",
+ "voice": "Hải Đăng",
+ "pause": 0.3,
+ "scenes": [
+  {
+   "background": "studio",
+   "camera": {
+    "keyframes": [
+     {
+      "t": 0,
+      "zoom": 1,
+      "x": 640,
+      "y": 360
+     },
+     {
+      "t": 5,
+      "zoom": 1.08,
+      "x": 600,
+      "y": 380
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "bucket",
+     "x": 860,
+     "y": 690,
+     "scale": 1.7,
+     "keyframes": [
+      {
+       "t": 2.6,
+       "y": 690,
+       "rotate": 0
+      },
+      {
+       "t": 3.0,
+       "y": 650,
+       "rotate": -8
+      },
+      {
+       "t": 3.3,
+       "y": 690,
+       "rotate": 0
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "x": 430,
+     "y": 700,
+     "scale": 0.95,
+     "pose": 3,
+     "emotion": 7
+    }
+   ],
+   "speaker": 0,
+   "lines": [
+    "Anh em có tin không, từng có hẳn một cuộc chiến nổ ra chỉ vì… một cái xô gỗ."
+   ]
+  },
+  {
+   "background": "medieval_street",
+   "transition": {
+    "type": "fade",
+    "duration": 0.4
+   },
+   "camera": {
+    "keyframes": [
+     {
+      "t": 0,
+      "zoom": 1.12,
+      "x": 640,
+      "y": 400
+     },
+     {
+      "t": 6,
+      "zoom": 1,
+      "x": 640,
+      "y": 360
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "soldier_modena",
+     "x": 170,
+     "y": 700,
+     "scale": 0.58,
+     "pose": 5,
+     "emotion": 5,
+     "flip": true
+    },
+    {
+     "id": "soldier_modena",
+     "x": 390,
+     "y": 700,
+     "scale": 0.62,
+     "pose": 0,
+     "emotion": 5,
+     "flip": true,
+     "tabard": "#f2d24e"
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 890,
+     "y": 700,
+     "scale": 0.62,
+     "pose": 0,
+     "emotion": 5
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 1110,
+     "y": 700,
+     "scale": 0.58,
+     "pose": 5,
+     "emotion": 5,
+     "beard": null
+    }
+   ],
+   "texts": [
+    {
+     "x": 640,
+     "y": 70,
+     "text": "Ý, năm 1325",
+     "size": 40,
+     "color": "#ffffff",
+     "box": "#1b1a1d",
+     "fixed": true
+    },
+    {
+     "x": 280,
+     "y": 230,
+     "text": "MODENA",
+     "size": 36,
+     "color": "#ffffff",
+     "box": "#2f5fa8"
+    },
+    {
+     "x": 1000,
+     "y": 230,
+     "text": "BOLOGNA",
+     "size": 36,
+     "color": "#ffffff",
+     "box": "#b8322f"
+    }
+   ],
+   "lines": [
+    "Năm 1325, ở Ý, hai thành phố Modena và Bologna vốn đã ghét nhau từ lâu."
+   ]
+  },
+  {
+   "background": "town_square_night",
+   "transition": {
+    "type": "slide",
+    "duration": 0.4
+   },
+   "props": [
+    {
+     "id": "well",
+     "x": 860,
+     "y": 690
+    },
+    {
+     "id": "bucket",
+     "x": 960,
+     "y": 705,
+     "scale": 0.9,
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "soldier_modena",
+     "y": 700,
+     "scale": 0.56,
+     "pose": 11,
+     "emotion": 2,
+     "flip": true,
+     "motion": "walk",
+     "speed": 0,
+     "phase": 0.2,
+     "keyframes": [
+      {
+       "t": 0,
+       "x": -120
+      },
+      {
+       "t": 3.2,
+       "x": 420
+      }
+     ]
+    },
+    {
+     "id": "soldier_modena",
+     "y": 700,
+     "scale": 0.6,
+     "pose": 11,
+     "emotion": 2,
+     "flip": true,
+     "motion": "walk",
+     "speed": 0,
+     "tabard": "#f2d24e",
+     "keyframes": [
+      {
+       "t": 0,
+       "x": 40
+      },
+      {
+       "t": 3.2,
+       "x": 600
+      }
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "x": 640,
+     "y": 70,
+     "text": "Bologna, giữa đêm",
+     "size": 40,
+     "color": "#ffffff",
+     "box": "#1b1a1d",
+     "fixed": true
+    }
+   ],
+   "lines": [
+    "Theo giai thoại, một nhóm lính Modena lẻn vào Bologna"
+   ]
+  },
+  {
+   "background": "town_square_night",
+   "camera": {
+    "keyframes": [
+     {
+      "t": 0,
+      "zoom": 1.2,
+      "x": 760,
+      "y": 440
+     },
+     {
+      "t": 3.5,
+      "zoom": 1.05,
+      "x": 700,
+      "y": 380
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "well",
+     "x": 860,
+     "y": 690
+    },
+    {
+     "id": "bucket",
+     "x": 620,
+     "y": 622,
+     "scale": 0.8,
+     "front": true,
+     "keyframes": [
+      {
+       "t": 0,
+       "x": 700,
+       "y": 700
+      },
+      {
+       "t": 0.7,
+       "x": 620,
+       "y": 622
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "soldier_modena",
+     "x": 380,
+     "y": 700,
+     "scale": 0.58,
+     "pose": 2,
+     "emotion": 2
+    },
+    {
+     "id": "soldier_modena",
+     "x": 620,
+     "y": 700,
+     "scale": 0.6,
+     "pose": 0,
+     "emotion": 7,
+     "tabard": "#f2d24e",
+     "weapon": null
+    }
+   ],
+   "hold": 0.3,
+   "lines": [
+    "và lấy trộm cái xô gỗ ở giếng nước giữa thành."
+   ]
+  },
+  {
+   "background": "battlefield",
+   "transition": {
+    "type": "fade",
+    "duration": 0.4
+   },
+   "camera": {
+    "keyframes": [
+     {
+      "t": 0,
+      "zoom": 1.15,
+      "x": 860,
+      "y": 420
+     },
+     {
+      "t": 5.5,
+      "zoom": 1,
+      "x": 640,
+      "y": 360
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "soldier_modena",
+     "x": 110,
+     "y": 700,
+     "scale": 0.55,
+     "pose": 9,
+     "emotion": 3,
+     "flip": true
+    },
+    {
+     "id": "soldier_modena",
+     "x": 250,
+     "y": 700,
+     "scale": 0.58,
+     "pose": 9,
+     "emotion": 3,
+     "flip": true,
+     "tabard": "#f2d24e"
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 760,
+     "y": 640,
+     "scale": 0.45,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -40,
+     "phase": 0.1
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 900,
+     "y": 640,
+     "scale": 0.45,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -40,
+     "phase": 0.4,
+     "beard": null
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 1040,
+     "y": 640,
+     "scale": 0.45,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -40,
+     "phase": 0.25
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 1180,
+     "y": 640,
+     "scale": 0.45,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -40,
+     "phase": 0.55,
+     "beard": null
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 690,
+     "y": 710,
+     "scale": 0.52,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -45,
+     "phase": 0.35,
+     "beard": "#2e2a2a"
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 840,
+     "y": 710,
+     "scale": 0.52,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -45,
+     "phase": 0.05
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 990,
+     "y": 710,
+     "scale": 0.52,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -45,
+     "phase": 0.45,
+     "beard": null
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 1140,
+     "y": 710,
+     "scale": 0.52,
+     "pose": 11,
+     "emotion": 5,
+     "motion": "walk",
+     "speed": -45,
+     "phase": 0.15
+    }
+   ],
+   "lines": [
+    "Bologna nổi giận, kéo cả một đội quân đông gấp mấy lần sang đòi lại."
+   ]
+  },
+  {
+   "background": "battlefield",
+   "transition": {
+    "type": "slide",
+    "duration": 0.4
+   },
+   "props": [
+    {
+     "id": "bucket",
+     "x": 560,
+     "y": 625,
+     "scale": 0.85,
+     "front": true
+    }
+   ],
+   "actors": [
+    {
+     "id": "soldier_modena",
+     "x": 340,
+     "y": 700,
+     "scale": 0.58,
+     "pose": 10,
+     "emotion": 7,
+     "motion": "dance",
+     "phase": 0.3
+    },
+    {
+     "id": "soldier_modena",
+     "x": 560,
+     "y": 700,
+     "scale": 0.62,
+     "pose": 0,
+     "emotion": 7,
+     "tabard": "#f2d24e",
+     "weapon": null
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 900,
+     "y": 700,
+     "scale": 0.56,
+     "pose": 0,
+     "emotion": 4,
+     "beard": null
+    },
+    {
+     "id": "soldier_bologna",
+     "x": 1100,
+     "y": 700,
+     "scale": 0.56,
+     "pose": 4,
+     "emotion": 6
+    }
+   ],
+   "lines": [
+    "Vậy mà Modena lại thắng, và giữ luôn cái xô."
+   ]
+  },
+  {
+   "background": "museum",
+   "transition": {
+    "type": "fade",
+    "duration": 0.4
+   },
+   "camera": {
+    "keyframes": [
+     {
+      "t": 0,
+      "zoom": 1.15,
+      "x": 760,
+      "y": 420
+     },
+     {
+      "t": 5,
+      "zoom": 1,
+      "x": 640,
+      "y": 360
+     }
+    ]
+   },
+   "props": [
+    {
+     "id": "rope_barrier",
+     "x": 820,
+     "y": 690
+    },
+    {
+     "id": "display_case",
+     "x": 820,
+     "y": 640
+    }
+   ],
+   "actors": [
+    {
+     "id": "hero",
+     "x": 360,
+     "y": 700,
+     "scale": 0.92,
+     "pose": 3,
+     "emotion": 0
+    }
+   ],
+   "texts": [
+    {
+     "x": 640,
+     "y": 70,
+     "text": "Modena, ngày nay",
+     "size": 40,
+     "color": "#ffffff",
+     "box": "#1b1a1d",
+     "fixed": true
+    }
+   ],
+   "speaker": 0,
+   "hold": 1.0,
+   "lines": [
+    "Đến tận bây giờ, cái xô ấy vẫn còn được trưng bày ở Modena."
+   ]
+  }
+ ]
+}
